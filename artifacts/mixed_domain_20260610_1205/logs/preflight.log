@@ -1,0 +1,25 @@
+=== Preflight Log ===
+Date: 2026-06-10 12:05 UTC
+Branch: main
+Commit: 97fc1df
+
+=== GPU Samples ===
+Sample 1: GPU0=78441MiB/96%, GPU1=78441MiB/96%, GPU2=29083MiB/96%, GPU3=5481MiB/0%, GPU4=4MiB/0%, GPU5=4MiB/0%, GPU6=4MiB/0%, GPU7=4MiB/0%
+Sample 2: GPU0=78441MiB/0%, GPU1=78441MiB/0%, GPU2=29083MiB/97%, GPU3=5481MiB/0%, GPU4=4MiB/0%, GPU5=4MiB/0%, GPU6=4MiB/0%, GPU7=4MiB/0%
+Sample 3: GPU0=78441MiB/96%, GPU1=78441MiB/96%, GPU2=29083MiB/100%, GPU3=5481MiB/0%, GPU4=4MiB/0%, GPU5=4MiB/0%, GPU6=4MiB/0%, GPU7=4MiB/0%
+Sample 4: GPU0=78441MiB/96%, GPU1=78441MiB/96%, GPU2=29083MiB/100%, GPU3=5481MiB/0%, GPU4=4MiB/0%, GPU5=4MiB/0%, GPU6=4MiB/0%, GPU7=4MiB/0%
+Sample 5: GPU0=78441MiB/0%, GPU1=78441MiB/0%, GPU2=29083MiB/100%, GPU3=5481MiB/0%, GPU4=4MiB/0%, GPU5=4MiB/0%, GPU6=4MiB/0%, GPU7=4MiB/0%
+
+Selected: GPU 4 (4 MiB used, 0% utilization, no compute processes)
+Busy: GPU 0,1 (78GB, active), GPU 2 (29GB, active), GPU 3 (5.5GB, idle but occupied)
+
+=== Environment ===
+torch: 2.7.1+cu126
+cuda_available: True
+device: NVIDIA A100-SXM4-80GB
+mamba_ssm: OK
+speechtokenizer_config: OK
+speechtokenizer_weights: OK
+
+=== Secrets ===
+.secrets/ in .gitignore: OK

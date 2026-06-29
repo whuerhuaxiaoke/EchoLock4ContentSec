@@ -1,0 +1,33 @@
+# Cross-domain eval suite config
+# Usage: python scripts/run_eval_suite.py --suite configs/experiments/cross_domain_eval.yaml
+run_id: cross_domain_eval
+out_dir: artifacts/cross_domain_eval
+default_config: configs/experiments/cvoicefake_mamba_2s.yaml
+
+tasks:
+  # CVoiceFake checkpoint on ASVspoof
+  - name: cvoice_on_asvspoof
+    kind: eval
+    checkpoint: artifacts/overnight_20260609_1600/cvoicefake_mamba_subset/checkpoint.pt
+    manifest: data/asvspoof_hf/real_protocol_subset_large/eval.csv
+    config: configs/real_cvoicefake_gpu.yaml
+
+  # ASVspoof checkpoint on CVoiceFake
+  - name: asvspoof_on_cvoice
+    kind: eval
+    checkpoint: artifacts/overnight_20260609_1600/asvspoof_larger_subset/checkpoint.pt
+    manifest: data/cvoicefake_small/balanced_subset/eval.csv
+    config: configs/real_asvspoof_gpu_large.yaml
+
+  # In-domain baselines for comparison
+  - name: cvoice_in_domain
+    kind: eval
+    checkpoint: artifacts/overnight_20260609_1600/cvoicefake_mamba_subset/checkpoint.pt
+    manifest: data/cvoicefake_small/balanced_subset/eval.csv
+    config: configs/real_cvoicefake_gpu.yaml
+
+  - name: asvspoof_in_domain
+    kind: eval
+    checkpoint: artifacts/overnight_20260609_1600/asvspoof_larger_subset/checkpoint.pt
+    manifest: data/asvspoof_hf/real_protocol_subset_large/eval.csv
+    config: configs/real_asvspoof_gpu_large.yaml

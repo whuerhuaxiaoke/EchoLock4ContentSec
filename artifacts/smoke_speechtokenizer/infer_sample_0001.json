@@ -1,0 +1,21 @@
+{
+  "audio": "data/smoke/wav/sample_0001.wav",
+  "label": "bonafide",
+  "prob_spoof": 0.4791688024997711,
+  "prob_bonafide": 0.5208311975002289,
+  "threshold": 0.5,
+  "frontend": "speechtokenizer",
+  "privacy_flags": {
+    "semantic_token_discarded": true,
+    "raw_audio_persisted": false,
+    "transcript_used": false,
+    "frontend": "speechtokenizer",
+    "acoustic_rvq_layers": 7,
+    "warning": null,
+    "speech_tokenizer_checkpoint": "SpeechTokenizer.pt"
+  },
+  "backend": {
+    "sequence_backend": "fallback_bigru",
+    "dual_branch": true
+  }
+}

@@ -1,0 +1,53 @@
+seed: 20260612
+sample_rate: 16000
+frontend:
+  name: speechtokenizer
+  num_codebooks: 7
+  num_bins: 1024
+  frame_ms: 25.0
+  hop_ms: 10.0
+  cache_dir: artifacts/mixed_domain_20260610_1205/token_cache_mixed_bigru
+  use_cache: true
+  strict: true
+  config_path: weights/speechtokenizer_hubert_avg/config.json
+  checkpoint_path: weights/speechtokenizer_hubert_avg/SpeechTokenizer.pt
+  discard_semantic: true
+  max_frames: 96
+data:
+  train_manifest: data/mixed_domain/cvoice_asv_balanced_v1/train.csv
+  dev_manifest: data/mixed_domain/cvoice_asv_balanced_v1/dev.csv
+  eval_manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_combined.csv
+  max_seconds: 2.0
+  batch_size: 4
+  num_workers: 0
+  augment: true
+  noise_augment:
+    enabled: true
+    probability: 0.8
+    snr_db_choices:
+    - 5
+    - 10
+    - 20
+    - 30
+  sampler: domain_label_balanced
+  augment_gate: 0.8
+model:
+  num_codebooks: 7
+  vocab_size: 1024
+  embed_dim: 16
+  hidden_dim: 64
+  num_layers: 1
+  dropout: 0.1
+  packing: shuffle_aware
+  sequence_backend: mamba-ssm
+train:
+  epochs: 5
+  lr: 0.001
+  weight_decay: 0.0001
+  threshold: 0.5
+  device: cuda
+  out_dir: artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch
+  log_every: 10
+  lambda_bce: 1.0
+  lambda_supcon: 0.0
+  lambda_ebm: 0.0

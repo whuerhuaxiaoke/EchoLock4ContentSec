@@ -1,0 +1,1 @@
+{"epoch": 1, "f1": 0.9743589743589743, "acc": 0.975, "accuracy": 0.975, "eer": 0.0, "auc": 1.0, "threshold_eer": 0.4899919927120209, "threshold": 0.5, "num_samples": 120}

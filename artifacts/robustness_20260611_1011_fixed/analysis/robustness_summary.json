@@ -1,0 +1,184 @@
+{
+  "models": {
+    "mamba": {
+      "clean": {
+        "auc": 0.806625,
+        "eer": 0.30000000000000004,
+        "accuracy": 0.78
+      },
+      "corruptions": {
+        "clipping_mild": {
+          "auc": 0.7926,
+          "eer": 0.30499999999999994,
+          "accuracy": 0.735,
+          "auc_drop": 0.014
+        },
+        "dropout_1pct": {
+          "auc": 0.8082999999999999,
+          "eer": 0.29000000000000004,
+          "accuracy": 0.7575,
+          "auc_drop": -0.0017
+        },
+        "dropout_3pct": {
+          "auc": 0.8205250000000001,
+          "eer": 0.2725,
+          "accuracy": 0.77,
+          "auc_drop": -0.0139
+        },
+        "noise_snr10": {
+          "auc": 0.5246,
+          "eer": 0.475,
+          "accuracy": 0.52,
+          "auc_drop": 0.282
+        },
+        "noise_snr20": {
+          "auc": 0.6254500000000001,
+          "eer": 0.4175,
+          "accuracy": 0.585,
+          "auc_drop": 0.1812
+        },
+        "noise_snr5": {
+          "auc": 0.40765,
+          "eer": 0.5974999999999999,
+          "accuracy": 0.43,
+          "auc_drop": 0.399
+        },
+        "resample_8k": {
+          "auc": 0.8565,
+          "eer": 0.2425,
+          "accuracy": 0.795,
+          "auc_drop": -0.0499
+        }
+      }
+    },
+    "bigru": {
+      "clean": {
+        "auc": 0.895925,
+        "eer": 0.18500000000000003,
+        "accuracy": 0.85
+      },
+      "corruptions": {
+        "clipping_mild": {
+          "auc": 0.870025,
+          "eer": 0.21499999999999997,
+          "accuracy": 0.8125,
+          "auc_drop": 0.0259
+        },
+        "dropout_1pct": {
+          "auc": 0.879225,
+          "eer": 0.21749999999999997,
+          "accuracy": 0.81,
+          "auc_drop": 0.0167
+        },
+        "dropout_3pct": {
+          "auc": 0.876825,
+          "eer": 0.19249999999999998,
+          "accuracy": 0.8,
+          "auc_drop": 0.0191
+        },
+        "noise_snr10": {
+          "auc": 0.472275,
+          "eer": 0.5275000000000001,
+          "accuracy": 0.4525,
+          "auc_drop": 0.4236
+        },
+        "noise_snr20": {
+          "auc": 0.46165,
+          "eer": 0.53,
+          "accuracy": 0.515,
+          "auc_drop": 0.4343
+        },
+        "noise_snr5": {
+          "auc": 0.5119625,
+          "eer": 0.53,
+          "accuracy": 0.49,
+          "auc_drop": 0.384
+        },
+        "resample_8k": {
+          "auc": 0.8255250000000001,
+          "eer": 0.22749999999999998,
+          "accuracy": 0.77,
+          "auc_drop": 0.0704
+        }
+      }
+    }
+  },
+  "corruption_ranking": [
+    {
+      "model": "bigru",
+      "corruption": "noise_snr20",
+      "auc_drop": 0.4343
+    },
+    {
+      "model": "bigru",
+      "corruption": "noise_snr10",
+      "auc_drop": 0.4236
+    },
+    {
+      "model": "mamba",
+      "corruption": "noise_snr5",
+      "auc_drop": 0.399
+    },
+    {
+      "model": "bigru",
+      "corruption": "noise_snr5",
+      "auc_drop": 0.384
+    },
+    {
+      "model": "mamba",
+      "corruption": "noise_snr10",
+      "auc_drop": 0.282
+    },
+    {
+      "model": "mamba",
+      "corruption": "noise_snr20",
+      "auc_drop": 0.1812
+    },
+    {
+      "model": "bigru",
+      "corruption": "resample_8k",
+      "auc_drop": 0.0704
+    },
+    {
+      "model": "bigru",
+      "corruption": "clipping_mild",
+      "auc_drop": 0.0259
+    },
+    {
+      "model": "bigru",
+      "corruption": "dropout_3pct",
+      "auc_drop": 0.0191
+    },
+    {
+      "model": "bigru",
+      "corruption": "dropout_1pct",
+      "auc_drop": 0.0167
+    },
+    {
+      "model": "mamba",
+      "corruption": "clipping_mild",
+      "auc_drop": 0.014
+    },
+    {
+      "model": "mamba",
+      "corruption": "dropout_1pct",
+      "auc_drop": -0.0017
+    },
+    {
+      "model": "mamba",
+      "corruption": "dropout_3pct",
+      "auc_drop": -0.0139
+    },
+    {
+      "model": "mamba",
+      "corruption": "resample_8k",
+      "auc_drop": -0.0499
+    }
+  ],
+  "worst_corruption": {
+    "model": "bigru",
+    "corruption": "noise_snr20",
+    "auc_drop": 0.4343
+  },
+  "average_auc_drop": 0.156
+}

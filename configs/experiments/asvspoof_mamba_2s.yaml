@@ -1,0 +1,42 @@
+# ASVspoof Mamba 2s — recommended default
+seed: 20260609
+sample_rate: 16000
+frontend:
+  name: speechtokenizer
+  strict: true
+  config_path: weights/speechtokenizer_hubert_avg/config.json
+  checkpoint_path: weights/speechtokenizer_hubert_avg/SpeechTokenizer.pt
+  discard_semantic: true
+  num_codebooks: 7
+  num_bins: 1024
+  max_frames: 96
+  cache_dir: artifacts/token_cache_asvspoof
+  use_cache: true
+data:
+  train_manifest: data/asvspoof_hf/real_protocol_subset_large/train.csv
+  dev_manifest: data/asvspoof_hf/real_protocol_subset_large/dev.csv
+  eval_manifest: data/asvspoof_hf/real_protocol_subset_large/eval.csv
+  max_seconds: 2.0
+  batch_size: 4
+  num_workers: 0
+  augment: false
+model:
+  num_codebooks: 7
+  vocab_size: 1024
+  embed_dim: 16
+  hidden_dim: 64
+  num_layers: 1
+  dropout: 0.1
+  packing: shuffle_aware
+  sequence_backend: auto
+train:
+  epochs: 2
+  lr: 0.001
+  weight_decay: 0.0001
+  threshold: 0.5
+  device: cuda
+  out_dir: artifacts/experiments/asvspoof_mamba_2s
+  log_every: 10
+  lambda_bce: 1.0
+  lambda_supcon: 0.0
+  lambda_ebm: 0.0

@@ -1,0 +1,7 @@
+{
+  "cvoicefake_small": {
+    "threshold": 0.315,
+    "dev_value": 0.8559892328398385,
+    "n": 800
+  }
+}

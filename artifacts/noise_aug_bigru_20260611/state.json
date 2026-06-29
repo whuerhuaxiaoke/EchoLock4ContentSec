@@ -1,0 +1,37 @@
+{
+  "status": "completed",
+  "started_at": "2026-06-11T11:33:45+00:00",
+  "completed_at": "2026-06-11T11:58:27+00:00",
+  "host": "training-host",
+  "selected_gpu": 4,
+  "config": "configs/experiments/mixed_domain_bigru_2s_noise_aug.yaml",
+  "out_dir": "artifacts/noise_aug_bigru_20260611/mixed_bigru_noise_aug",
+  "checkpoint": "artifacts/noise_aug_bigru_20260611/mixed_bigru_noise_aug/checkpoint.pt",
+  "train_samples": 6000,
+  "dev_samples": 1200,
+  "epochs": 2,
+  "batch_size": 4,
+  "steps_per_epoch": 1500,
+  "noise_augment": {
+    "enabled": true,
+    "probability": 0.5,
+    "snr_db_choices": [
+      5,
+      10,
+      20,
+      30
+    ]
+  },
+  "steps": [
+    "gpu_preflight",
+    "training",
+    "eval_clean",
+    "eval_corruptions",
+    "report"
+  ],
+  "run_base_commit": "5ec5990",
+  "experiment_commit": "c57035d",
+  "provenance_update_commit": "a549c80",
+  "report_cleanup_commit": "this commit",
+  "corruption_source_artifact": "artifacts/robustness_20260611_1011_fixed"
+}

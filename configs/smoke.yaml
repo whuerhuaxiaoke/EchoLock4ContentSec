@@ -1,0 +1,35 @@
+seed: 1337
+sample_rate: 16000
+frontend:
+  name: fallback
+  num_codebooks: 4
+  num_bins: 128
+  cache_dir: artifacts/smoke/token_cache
+  use_cache: true
+data:
+  train_manifest: data/smoke/train.csv
+  dev_manifest: data/smoke/dev.csv
+  eval_manifest: data/smoke/eval.csv
+  max_seconds: 2.0
+  batch_size: 8
+  num_workers: 0
+  augment: true
+model:
+  num_codebooks: 4
+  vocab_size: 128
+  embed_dim: 32
+  hidden_dim: 64
+  num_layers: 1
+  dropout: 0.1
+  packing: shuffle_aware
+train:
+  epochs: 2
+  lr: 0.001
+  weight_decay: 0.0001
+  threshold: 0.5
+  device: cpu
+  out_dir: artifacts/smoke
+  log_every: 5
+  lambda_bce: 1.0
+  lambda_supcon: 0.0
+  lambda_ebm: 0.0

@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "started_at": "2026-06-11T08:38:28 UTC",
+  "completed_at": "2026-06-11T09:05:00 UTC",
+  "commit": "1cf1d27",
+  "host": "bh",
+  "selected_gpu": 4,
+  "steps": {
+    "preflight_done": true,
+    "corruption_manifest_done": true,
+    "eval_mamba_done": true,
+    "eval_bigru_done": true,
+    "analysis_done": true,
+    "report_done": true
+  },
+  "corruption_matrix": ["clean", "resample_8k", "noise_snr20", "noise_snr10", "noise_snr5", "dropout_1pct", "dropout_3pct", "clipping_mild"],
+  "data_subset": 400,
+  "total_corrupted_samples": 3200,
+  "note": "ffmpeg/sox not available, skipping codec corruptions (mp3/opus)",
+  "key_findings": {
+    "worst_corruption": "noise_snr5",
+    "worst_auc_drop": 0.4306,
+    "average_auc_drop": 0.1663,
+    "noise_is_critical": true
+  }
+}

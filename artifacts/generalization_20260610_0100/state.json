@@ -1,0 +1,118 @@
+{
+  "status": "complete",
+  "started_at": "2026-06-10T03:30:00+08:00",
+  "finished_at": "2026-06-10T07:00:00+08:00",
+  "git_commit_start": "b9fa49b",
+  "gpu_index": 4,
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "environment": {
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "mamba_ssm": "2.3.2.post1",
+    "default_backend": "mamba_ssm"
+  },
+  "experiments": [
+    {
+      "name": "cross_dataset_cvoice_on_asvspoof",
+      "checkpoint": "artifacts/overnight_20260609_1600/cvoicefake_mamba_subset/checkpoint.pt",
+      "manifest": "data/asvspoof_hf/real_protocol_subset_large/eval.csv",
+      "metrics": {
+        "accuracy": 0.495,
+        "eer": 0.5733,
+        "auc": 0.4048
+      },
+      "output": "artifacts/generalization_20260610_0100/cross_dataset/cvoice_ckpt_on_asvspoof/"
+    },
+    {
+      "name": "cross_dataset_asvspoof_on_cvoice",
+      "checkpoint": "artifacts/overnight_20260609_1600/asvspoof_larger_subset/checkpoint.pt",
+      "manifest": "data/cvoicefake_small/balanced_subset/eval.csv",
+      "metrics": {
+        "accuracy": 0.4825,
+        "eer": 0.4975,
+        "auc": 0.4961
+      },
+      "output": "artifacts/generalization_20260610_0100/cross_dataset/asvspoof_ckpt_on_cvoicefake/"
+    },
+    {
+      "name": "ablation_cvoice_bigru",
+      "backend": "fallback_bigru",
+      "metrics": {
+        "accuracy": 0.8981,
+        "f1": 0.8934,
+        "eer": 0.1169,
+        "auc": 0.9464
+      },
+      "output": "artifacts/generalization_20260610_0100/ablations/cvoice_bigru_eval/"
+    },
+    {
+      "name": "ablation_asvspoof_bigru",
+      "backend": "fallback_bigru",
+      "metrics": {
+        "accuracy": 0.8583,
+        "f1": 0.8369,
+        "eer": 0.1433,
+        "auc": 0.9226
+      },
+      "output": "artifacts/generalization_20260610_0100/ablations/asvspoof_bigru_eval/"
+    },
+    {
+      "name": "ablation_max_seconds_1s",
+      "max_seconds": 1.0,
+      "metrics": {
+        "accuracy": 0.8706,
+        "f1": 0.872,
+        "eer": 0.1256,
+        "auc": 0.9401
+      },
+      "output": "artifacts/generalization_20260610_0100/ablations/max_seconds_1s_eval/"
+    },
+    {
+      "name": "ablation_max_seconds_2s",
+      "max_seconds": 2.0,
+      "metrics": {
+        "accuracy": 0.905,
+        "f1": 0.9,
+        "eer": 0.0925,
+        "auc": 0.9634
+      },
+      "output": "artifacts/generalization_20260610_0100/ablations/max_seconds_2s_eval/"
+    }
+  ],
+  "baseline_metrics": {
+    "cvoice_mamba_in_domain": {
+      "accuracy": 0.8875,
+      "f1": 0.8852,
+      "eer": 0.1188,
+      "auc": 0.9464
+    },
+    "asvspoof_mamba_in_domain": {
+      "accuracy": 0.82,
+      "f1": 0.7823,
+      "eer": 0.1433,
+      "auc": 0.92
+    }
+  },
+  "artifact_paths": {
+    "report": "artifacts/generalization_20260610_0100/REPORT.md",
+    "state": "artifacts/generalization_20260610_0100/state.json",
+    "analysis": "artifacts/generalization_20260610_0100/analysis/experiment_summary.csv",
+    "configs": [
+      "configs/ablation_cvoicefake_bigru.yaml",
+      "configs/ablation_asvspoof_bigru.yaml",
+      "configs/ablation_cvoicefake_1s.yaml",
+      "configs/ablation_cvoicefake_2s.yaml",
+      "configs/ablation_cvoicefake_4s.yaml"
+    ],
+    "scripts": [
+      "scripts/experiment_utils.py"
+    ]
+  },
+  "blockers": [],
+  "compliance": {
+    "no_processes_killed": true,
+    "only_idle_gpu_used": true,
+    "no_secrets_committed": true,
+    "no_old_artifacts_overwritten": true
+  }
+}

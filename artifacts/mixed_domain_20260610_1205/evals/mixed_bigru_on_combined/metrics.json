@@ -1,0 +1,246 @@
+{
+  "f1": 0.8177257525083612,
+  "acc": 0.8442857142857143,
+  "accuracy": 0.8442857142857143,
+  "eer": 0.16928571428571426,
+  "auc": 0.9006448979591837,
+  "threshold_eer": 0.2479642927646637,
+  "threshold": 0.5,
+  "num_samples": 1400,
+  "worst_group_eer": 0.16125,
+  "groups": {
+    "domain": {
+      "asvspoof2019_la_hf": {
+        "n": 600,
+        "eer": 0.13666666666666666,
+        "auc": 0.9318444444444444,
+        "f1": 0.8055009823182712,
+        "acc": 0.835,
+        "accuracy": 0.835,
+        "reason": "ok"
+      },
+      "cvoicefake_small": {
+        "n": 800,
+        "eer": 0.16125,
+        "auc": 0.9136687499999999,
+        "f1": 0.826783114992722,
+        "acc": 0.85125,
+        "accuracy": 0.85125,
+        "reason": "ok"
+      }
+    },
+    "attack": {
+      "A07": {
+        "n": 25,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9795918367346939,
+        "acc": 0.96,
+        "accuracy": 0.96,
+        "reason": "single_class_group"
+      },
+      "A08": {
+        "n": 21,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9230769230769231,
+        "acc": 0.8571428571428571,
+        "accuracy": 0.8571428571428571,
+        "reason": "single_class_group"
+      },
+      "A09": {
+        "n": 21,
+        "eer": null,
+        "auc": null,
+        "f1": 0.95,
+        "acc": 0.9047619047619048,
+        "accuracy": 0.9047619047619048,
+        "reason": "single_class_group"
+      },
+      "A10": {
+        "n": 19,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9142857142857143,
+        "acc": 0.8421052631578947,
+        "accuracy": 0.8421052631578947,
+        "reason": "single_class_group"
+      },
+      "A11": {
+        "n": 19,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9444444444444444,
+        "acc": 0.8947368421052632,
+        "accuracy": 0.8947368421052632,
+        "reason": "single_class_group"
+      },
+      "A12": {
+        "n": 26,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9166666666666666,
+        "acc": 0.8461538461538461,
+        "accuracy": 0.8461538461538461,
+        "reason": "single_class_group"
+      },
+      "A13": {
+        "n": 28,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9230769230769231,
+        "acc": 0.8571428571428571,
+        "accuracy": 0.8571428571428571,
+        "reason": "single_class_group"
+      },
+      "A14": {
+        "n": 25,
+        "eer": null,
+        "auc": null,
+        "f1": 0.7804878048780488,
+        "acc": 0.64,
+        "accuracy": 0.64,
+        "reason": "single_class_group"
+      },
+      "A15": {
+        "n": 23,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9047619047619048,
+        "acc": 0.8260869565217391,
+        "accuracy": 0.8260869565217391,
+        "reason": "single_class_group"
+      },
+      "A16": {
+        "n": 29,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9259259259259259,
+        "acc": 0.8620689655172413,
+        "accuracy": 0.8620689655172413,
+        "reason": "single_class_group"
+      },
+      "A17": {
+        "n": 23,
+        "eer": null,
+        "auc": null,
+        "f1": 0.23076923076923078,
+        "acc": 0.13043478260869565,
+        "accuracy": 0.13043478260869565,
+        "reason": "single_class_group"
+      },
+      "A18": {
+        "n": 22,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "A19": {
+        "n": 19,
+        "eer": null,
+        "auc": null,
+        "f1": 0.19047619047619047,
+        "acc": 0.10526315789473684,
+        "accuracy": 0.10526315789473684,
+        "reason": "single_class_group"
+      },
+      "griffin_lim": {
+        "n": 63,
+        "eer": null,
+        "auc": null,
+        "f1": 0.273972602739726,
+        "acc": 0.15873015873015872,
+        "accuracy": 0.15873015873015872,
+        "reason": "single_class_group"
+      },
+      "multiband_melgan": {
+        "n": 79,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9806451612903225,
+        "acc": 0.9620253164556962,
+        "accuracy": 0.9620253164556962,
+        "reason": "single_class_group"
+      },
+      "none": {
+        "n": 700,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.99,
+        "accuracy": 0.99,
+        "reason": "single_class_group"
+      },
+      "parallel_wavegan": {
+        "n": 75,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9583333333333334,
+        "acc": 0.92,
+        "accuracy": 0.92,
+        "reason": "single_class_group"
+      },
+      "style_melgan": {
+        "n": 86,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9761904761904762,
+        "acc": 0.9534883720930233,
+        "accuracy": 0.9534883720930233,
+        "reason": "single_class_group"
+      },
+      "world": {
+        "n": 97,
+        "eer": null,
+        "auc": null,
+        "f1": 0.6527777777777778,
+        "acc": 0.4845360824742268,
+        "accuracy": 0.4845360824742268,
+        "reason": "single_class_group"
+      }
+    },
+    "codec": {
+      "flac": {
+        "n": 600,
+        "eer": 0.13666666666666666,
+        "auc": 0.9318444444444444,
+        "f1": 0.8055009823182712,
+        "acc": 0.835,
+        "accuracy": 0.835,
+        "reason": "ok"
+      },
+      "mp3": {
+        "n": 800,
+        "eer": 0.16125,
+        "auc": 0.9136687499999999,
+        "f1": 0.826783114992722,
+        "acc": 0.85125,
+        "accuracy": 0.85125,
+        "reason": "ok"
+      }
+    },
+    "replay": {
+      "logical_access": {
+        "n": 600,
+        "eer": 0.13666666666666666,
+        "auc": 0.9318444444444444,
+        "f1": 0.8055009823182712,
+        "acc": 0.835,
+        "accuracy": 0.835,
+        "reason": "ok"
+      },
+      "none": {
+        "n": 800,
+        "eer": 0.16125,
+        "auc": 0.9136687499999999,
+        "f1": 0.826783114992722,
+        "acc": 0.85125,
+        "accuracy": 0.85125,
+        "reason": "ok"
+      }
+    }
+  }
+}

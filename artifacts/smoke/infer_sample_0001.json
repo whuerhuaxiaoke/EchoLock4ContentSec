@@ -1,0 +1,18 @@
+{
+  "audio": "data/smoke/wav/sample_0001.wav",
+  "label": "spoof",
+  "prob_spoof": 0.6586885452270508,
+  "prob_bonafide": 0.3413114547729492,
+  "threshold": 0.5,
+  "frontend": "privacy_proxy_tokenizer",
+  "privacy_flags": {
+    "semantic_token_discarded": true,
+    "raw_audio_persisted": false,
+    "transcript_used": false,
+    "fallback_warning": "Engineering smoke demo only; not equivalent to SafeEar privacy guarantees."
+  },
+  "backend": {
+    "sequence_backend": "fallback_bigru",
+    "dual_branch": true
+  }
+}

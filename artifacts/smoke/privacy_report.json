@@ -1,0 +1,11 @@
+{
+  "cache_dir": "artifacts/smoke/token_cache",
+  "files_checked": 19,
+  "cache_files_found": 19,
+  "raw_audio_persisted": false,
+  "semantic_token_discarded": true,
+  "transcript_used": false,
+  "token_cache_contains_waveform": false,
+  "issues": [],
+  "status": "pass"
+}

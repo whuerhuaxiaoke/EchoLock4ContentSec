@@ -1,0 +1,53 @@
+{
+  "status": "completed",
+  "started_at": "2026-06-12T08:37:00+00:00",
+  "completed_at": "2026-06-12T12:48:07.616584+00:00",
+  "host": "training-host",
+  "commit": "efb1f0c (base) + working changes (dataset.py augment_gate, train.py augment_gate config read)",
+  "gpu_preflight": {
+    "samples": 5,
+    "result": "GPU 3-7 free. Selected GPU 4, 5.",
+    "consistent": true
+  },
+  "pytest": "125 passed, 4 skipped, 5 warnings",
+  "experiments_completed": [
+    {
+      "name": "seed_20260612",
+      "config": "configs/experiments/noise_aug_variants/seed_20260612.yaml",
+      "gpu": 4,
+      "epochs": 2,
+      "dev_auc": 0.9574
+    },
+    {
+      "name": "seed_20260613",
+      "config": "configs/experiments/noise_aug_variants/seed_20260613.yaml",
+      "gpu": 5,
+      "epochs": 2,
+      "dev_auc": 0.9574
+    },
+    {
+      "name": "mild_aug",
+      "config": "configs/experiments/noise_aug_variants/mild_aug.yaml",
+      "gpu": 4,
+      "epochs": 2,
+      "dev_auc": 0.9661
+    },
+    {
+      "name": "strong_aug",
+      "config": "configs/experiments/noise_aug_variants/strong_aug.yaml",
+      "gpu": 5,
+      "epochs": 2,
+      "dev_auc": 0.9481
+    }
+  ],
+  "code_changes": [
+    "echolock/data/dataset.py: added augment_gate parameter to EchoLockDataset",
+    "echolock/train.py: read augment_gate from config data section"
+  ],
+  "summarize_script_fixed": true,
+  "git_diff_check_passed": true,
+  "untracked_files_after_cleanup": 0,
+  "gpu_preflight_raw_samples_saved": false,
+  "gpu_preflight_note": "Only summary was recorded; raw 5-sample output was not saved in the previous run.",
+  "conclusion_scope": "Noise corruptions improved strongly; non-noise corruptions mixed (dropout/clipping sometimes below baseline)."
+}

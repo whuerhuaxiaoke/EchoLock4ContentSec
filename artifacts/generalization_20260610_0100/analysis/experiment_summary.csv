@@ -1,0 +1,9 @@
+experiment,accuracy,f1,eer,auc,num_samples
+cvoice_mamba_in_domain,0.8875,0.8852,0.1188,0.9464,1600
+asvspoof_mamba_in_domain,0.82,0.7823,0.1433,0.92,600
+cvoice_on_asvspoof,0.495,0.0257,0.5733,0.4048,600
+asvspoof_on_cvoice,0.4825,0.2404,0.4975,0.4961,1600
+cvoice_bigru,0.8981,0.8934,0.1169,0.9464,1600
+asvspoof_bigru,0.8583,0.8369,0.1433,0.9226,600
+cvoice_1s,0.8706,0.872,0.1256,0.9401,1600
+cvoice_2s,0.905,0.9,0.0925,0.9634,1600

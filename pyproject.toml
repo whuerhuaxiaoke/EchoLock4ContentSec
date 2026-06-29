@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echolock"
+version = "0.1.0"
+description = "Privacy-preserving audio deepfake detector research prototype"
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+dependencies = [
+  "torch",
+  "torchaudio",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "pandas",
+  "soundfile",
+  "librosa",
+  "tqdm",
+  "PyYAML",
+  "einops",
+  "matplotlib",
+  "gradio",
+  "pytest",
+  "ruff",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+optional = ["mamba-ssm"]
+
+[project.scripts]
+echolock = "echolock.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["echolock*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"

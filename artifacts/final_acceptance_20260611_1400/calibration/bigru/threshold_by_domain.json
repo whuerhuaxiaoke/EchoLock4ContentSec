@@ -1,0 +1,12 @@
+{
+  "asvspoof2019_la_hf": {
+    "threshold": 0.06,
+    "dev_value": 0.9975062344139651,
+    "n": 400
+  },
+  "cvoicefake_small": {
+    "threshold": 0.305,
+    "dev_value": 0.8753315649867374,
+    "n": 800
+  }
+}

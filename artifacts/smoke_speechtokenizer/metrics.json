@@ -1,0 +1,129 @@
+{
+  "f1": 0.0,
+  "acc": 0.5,
+  "accuracy": 0.5,
+  "eer": 0.4,
+  "auc": 0.61,
+  "threshold_eer": 0.4741617441177368,
+  "threshold": 0.5,
+  "num_samples": 20,
+  "worst_group_eer": 0.4222222222222222,
+  "groups": {
+    "domain": {
+      "synthetic_smoke": {
+        "n": 20,
+        "eer": 0.4,
+        "auc": 0.61,
+        "f1": 0.0,
+        "acc": 0.5,
+        "accuracy": 0.5,
+        "reason": "ok"
+      }
+    },
+    "attack": {
+      "codec_like": {
+        "n": 1,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "hf_attenuation": {
+        "n": 2,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "modulation": {
+        "n": 2,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "none": {
+        "n": 10,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "oversmooth": {
+        "n": 2,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "phase_anomaly": {
+        "n": 2,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "replay_noisy": {
+        "n": 1,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      }
+    },
+    "codec": {
+      "codec_proxy": {
+        "n": 1,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "wav": {
+        "n": 19,
+        "eer": 0.4222222222222222,
+        "auc": 0.6333333333333333,
+        "f1": 0.0,
+        "acc": 0.5263157894736842,
+        "accuracy": 0.5263157894736842,
+        "reason": "ok"
+      }
+    },
+    "replay": {
+      "none": {
+        "n": 19,
+        "eer": 0.4222222222222222,
+        "auc": 0.6555555555555557,
+        "f1": 0.0,
+        "acc": 0.5263157894736842,
+        "accuracy": 0.5263157894736842,
+        "reason": "ok"
+      },
+      "replay": {
+        "n": 1,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      }
+    }
+  }
+}

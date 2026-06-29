@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "started_at": "2026-06-10T12:05:00Z",
+  "finished_at": "2026-06-10T15:10:00Z",
+  "git_commit_start": "97fc1df",
+  "gpu_index": [
+    4,
+    5
+  ],
+  "selected_gpu_samples": [
+    {
+      "gpu": 4,
+      "memory_mib": 4,
+      "utilization_pct": 0
+    },
+    {
+      "gpu": 5,
+      "memory_mib": 4,
+      "utilization_pct": 0
+    }
+  ],
+  "datasets": {
+    "mixed_domain": {
+      "train": 6000,
+      "dev": 1200,
+      "eval_combined": 1400,
+      "eval_cvoicefake": 800,
+      "eval_asvspoof": 600
+    }
+  },
+  "experiments": {
+    "mixed_mamba": {
+      "backend": "mamba_ssm",
+      "dev_epoch1": {
+        "acc": 0.912,
+        "auc": 0.962,
+        "eer": 0.104
+      },
+      "dev_epoch2": {
+        "acc": 0.902,
+        "auc": 0.96,
+        "eer": 0.105
+      }
+    },
+    "mixed_bigru": {
+      "backend": "fallback_bigru",
+      "dev_epoch1": {
+        "acc": 0.86,
+        "auc": 0.958,
+        "eer": 0.105
+      },
+      "dev_epoch2": {
+        "acc": 0.903,
+        "auc": 0.97,
+        "eer": 0.095
+      }
+    }
+  },
+  "metrics": {
+    "mamba_on_cvoicefake": {
+      "acc": 0.87,
+      "auc": 0.919,
+      "eer": 0.139
+    },
+    "mamba_on_asvspoof": {
+      "acc": 0.697,
+      "auc": 0.857,
+      "eer": 0.23
+    },
+    "mamba_on_combined": {
+      "acc": 0.796,
+      "auc": 0.82,
+      "eer": 0.273
+    },
+    "bigru_on_cvoicefake": {
+      "acc": 0.851,
+      "auc": 0.914,
+      "eer": 0.161
+    },
+    "bigru_on_asvspoof": {
+      "acc": 0.835,
+      "auc": 0.932,
+      "eer": 0.137
+    },
+    "bigru_on_combined": {
+      "acc": 0.844,
+      "auc": 0.901,
+      "eer": 0.169
+    }
+  },
+  "calibration": {
+    "mamba_global_threshold": 0.26,
+    "bigru_global_threshold": 0.315,
+    "mamba_per_domain": {
+      "cvoicefake_small": 0.31,
+      "asvspoof2019_la_hf": 0.01
+    },
+    "bigru_per_domain": {
+      "cvoicefake_small": 0.315,
+      "asvspoof2019_la_hf": 0.05
+    }
+  },
+  "score_sanity": {
+    "all_auc_above_0_5": true,
+    "mamba_combined_znorm_auc": 0.897,
+    "bigru_combined_znorm_auc": 0.916
+  },
+  "artifact_paths": {
+    "report": "artifacts/mixed_domain_20260610_1205/REPORT.md",
+    "evals": "artifacts/mixed_domain_20260610_1205/evals/",
+    "calibration": "artifacts/mixed_domain_20260610_1205/calibration/",
+    "analysis": "artifacts/mixed_domain_20260610_1205/analysis/",
+    "batch_infer": "artifacts/mixed_domain_20260610_1205/batch_infer/",
+    "mixed_mamba_ckpt": "artifacts/mixed_domain_20260610_1205/mixed_mamba/checkpoint.pt",
+    "mixed_bigru_ckpt": "artifacts/mixed_domain_20260610_1205/mixed_bigru/checkpoint.pt"
+  },
+  "blockers": [],
+  "compliance": {
+    "no_processes_killed": true,
+    "only_idle_gpus": true,
+    "no_secrets_committed": true,
+    "no_old_artifacts_overwritten": true
+  }
+}

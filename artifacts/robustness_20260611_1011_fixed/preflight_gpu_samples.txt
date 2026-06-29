@@ -1,0 +1,14 @@
+# GPU Preflight Samples (manual, taken before benchmark run)
+# Date: 2026-06-11
+
+--- Sample 1 at 2026-06-11T10:08:00+00:00 ---
+0, 78441 MiB, 81920 MiB, 95 %
+1, 78441 MiB, 81920 MiB, 96 %
+2, 36343 MiB, 81920 MiB, 97 %
+3, 423 MiB, 81920 MiB, 0 %
+4, 4 MiB, 81920 MiB, 0 %
+5, 4 MiB, 81920 MiB, 0 %
+6, 52967 MiB, 81920 MiB, 97 %
+7, 53001 MiB, 81920 MiB, 97 %
+
+Selected GPU: 4 (4 MiB used, 0% utilization)

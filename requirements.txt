@@ -1,0 +1,13 @@
+numpy
+scipy
+scikit-learn
+pandas
+soundfile
+librosa
+tqdm
+pyyaml
+einops
+matplotlib
+gradio
+pytest
+ruff

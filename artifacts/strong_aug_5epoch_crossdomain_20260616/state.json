@@ -1,0 +1,24 @@
+{
+  "run_id": "strong_aug_5epoch_crossdomain_20260616",
+  "start_time": "2026-06-16T07:31:00Z",
+  "host": "training-host",
+  "commit": "ef322547cbb027b448fb8dbf2a43189ee374ae03",
+  "python": "3.10.12",
+  "planned_tasks": [
+    "GPU preflight",
+    "strong_aug 5 epoch training",
+    "clean + corruption eval",
+    "cross-domain eval",
+    "report generation"
+  ],
+  "config": "configs/experiments/noise_aug_variants/strong_aug_5epoch.yaml",
+  "artifact_dir": "artifacts/strong_aug_5epoch_crossdomain_20260616",
+  "gpu": 5,
+  "status": "complete",
+  "gpu_preflight": "artifacts/strong_aug_5epoch_crossdomain_20260616/gpu/gpu_preflight_summary.json",
+  "end_time": "2026-06-16T09:25:00Z",
+  "training_complete": true,
+  "eval_complete": true,
+  "checkpoint_epochs": 5,
+  "checkpoint_path": "artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt"
+}

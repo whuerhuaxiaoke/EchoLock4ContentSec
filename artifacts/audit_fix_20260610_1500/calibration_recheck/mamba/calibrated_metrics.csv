@@ -1,0 +1,3 @@
+eval_set,threshold_source,threshold,accuracy,f1,n
+combined,global,0.31,0.8107142857142857,0.7736976942783945,1400
+combined,per_domain,per_row,0.8107142857142857,0.7736976942783945,1400

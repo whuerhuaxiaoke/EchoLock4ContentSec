@@ -1,0 +1,102 @@
+{
+  "f1": 0.24036697247706423,
+  "acc": 0.4825,
+  "accuracy": 0.4825,
+  "eer": 0.49750000000000005,
+  "auc": 0.4960578125,
+  "threshold_eer": 0.0005332949222065508,
+  "threshold": 0.5,
+  "num_samples": 1600,
+  "worst_group_eer": 0.49750000000000005,
+  "groups": {
+    "domain": {
+      "cvoicefake_small": {
+        "n": 1600,
+        "eer": 0.49750000000000005,
+        "auc": 0.4960578125,
+        "f1": 0.24036697247706423,
+        "acc": 0.4825,
+        "accuracy": 0.4825,
+        "reason": "ok"
+      }
+    },
+    "attack": {
+      "griffin_lim": {
+        "n": 132,
+        "eer": null,
+        "auc": null,
+        "f1": 0.35,
+        "acc": 0.21212121212121213,
+        "accuracy": 0.21212121212121213,
+        "reason": "single_class_group"
+      },
+      "multiband_melgan": {
+        "n": 156,
+        "eer": null,
+        "auc": null,
+        "f1": 0.2569832402234637,
+        "acc": 0.14743589743589744,
+        "accuracy": 0.14743589743589744,
+        "reason": "single_class_group"
+      },
+      "none": {
+        "n": 800,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.80125,
+        "accuracy": 0.80125,
+        "reason": "single_class_group"
+      },
+      "parallel_wavegan": {
+        "n": 168,
+        "eer": null,
+        "auc": null,
+        "f1": 0.2127659574468085,
+        "acc": 0.11904761904761904,
+        "accuracy": 0.11904761904761904,
+        "reason": "single_class_group"
+      },
+      "style_melgan": {
+        "n": 172,
+        "eer": null,
+        "auc": null,
+        "f1": 0.26262626262626265,
+        "acc": 0.1511627906976744,
+        "accuracy": 0.1511627906976744,
+        "reason": "single_class_group"
+      },
+      "world": {
+        "n": 172,
+        "eer": null,
+        "auc": null,
+        "f1": 0.3300970873786408,
+        "acc": 0.19767441860465115,
+        "accuracy": 0.19767441860465115,
+        "reason": "single_class_group"
+      }
+    },
+    "codec": {
+      "mp3": {
+        "n": 1600,
+        "eer": 0.49750000000000005,
+        "auc": 0.4960578125,
+        "f1": 0.24036697247706423,
+        "acc": 0.4825,
+        "accuracy": 0.4825,
+        "reason": "ok"
+      }
+    },
+    "replay": {
+      "none": {
+        "n": 1600,
+        "eer": 0.49750000000000005,
+        "auc": 0.4960578125,
+        "f1": 0.24036697247706423,
+        "acc": 0.4825,
+        "accuracy": 0.4825,
+        "reason": "ok"
+      }
+    }
+  }
+}

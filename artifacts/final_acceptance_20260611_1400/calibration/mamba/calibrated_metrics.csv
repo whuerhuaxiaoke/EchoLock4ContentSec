@@ -1,0 +1,7 @@
+eval_set,threshold_source,threshold,accuracy,f1,n
+cvoicefake,global,0.28,0.87875,0.871523178807947,800
+cvoicefake,per_domain,per_row,0.87875,0.871523178807947,800
+asvspoof,global,0.28,0.715,0.6013986013986014,600
+asvspoof,per_domain,per_row,0.7883333333333333,0.7392197125256673,600
+combined,global,0.28,0.8085714285714286,0.7736486486486487,1400
+combined,per_domain,per_row,0.84,0.8196457326892109,1400

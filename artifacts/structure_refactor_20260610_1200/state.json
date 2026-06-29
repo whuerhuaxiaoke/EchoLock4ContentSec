@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "started_at": "2026-06-10T12:00:00+08:00",
+  "finished_at": "2026-06-10T12:30:00+08:00",
+  "git_commit_start": "d652a13",
+  "git_commit_end": "97fc1df",
+  "files_changed": [
+    "echolock/experiments/__init__.py",
+    "echolock/experiments/registry.py",
+    "echolock/experiments/runner.py",
+    "echolock/experiments/reporting.py",
+    "echolock/experiments/analysis.py",
+    "echolock/experiments/__main__.py",
+    "echolock/data/sampling.py",
+    "echolock/models/bimamba.py",
+    "scripts/run_eval_suite.py",
+    "scripts/summarize_experiments.py",
+    "configs/base/speechtokenizer.yaml",
+    "configs/base/model_mamba.yaml",
+    "configs/base/model_bigru.yaml",
+    "configs/experiments/cvoicefake_mamba_2s.yaml",
+    "configs/experiments/cvoicefake_bigru_2s.yaml",
+    "configs/experiments/asvspoof_mamba_2s.yaml",
+    "configs/experiments/asvspoof_bigru_2s.yaml",
+    "configs/experiments/cross_domain_eval.yaml",
+    "docs/generalization_findings.md",
+    "docs/experiment_workflow.md",
+    "docs/data_manifests.md",
+    "tests/test_sampling.py",
+    "tests/test_reporting.py",
+    "tests/test_sequence_backend.py",
+    "artifacts/generalization_20260610_0100/STRUCTURED_SUMMARY.md"
+  ],
+  "tests": {
+    "total": 35,
+    "passed": 33,
+    "skipped": 2,
+    "failed": 0
+  },
+  "artifact_paths": [
+    "artifacts/structure_refactor_20260610_1200/",
+    "artifacts/generalization_20260610_0100/STRUCTURED_SUMMARY.md"
+  ],
+  "blockers": [],
+  "compliance": {
+    "no_processes_killed": true,
+    "no_gpu_used": true,
+    "no_secrets_committed": true,
+    "no_artifacts_overwritten": true,
+    "all_tests_pass": true
+  }
+}

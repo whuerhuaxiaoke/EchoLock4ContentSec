@@ -1,0 +1,174 @@
+{
+  "f1": 0.836852207293666,
+  "acc": 0.8583333333333333,
+  "accuracy": 0.8583333333333333,
+  "eer": 0.1433333333333333,
+  "auc": 0.9226222222222221,
+  "threshold_eer": 8.900280954549089e-05,
+  "threshold": 0.5,
+  "num_samples": 600,
+  "worst_group_eer": 0.1433333333333333,
+  "groups": {
+    "domain": {
+      "asvspoof2019_la_hf": {
+        "n": 600,
+        "eer": 0.1433333333333333,
+        "auc": 0.9226222222222221,
+        "f1": 0.836852207293666,
+        "acc": 0.8583333333333333,
+        "accuracy": 0.8583333333333333,
+        "reason": "ok"
+      }
+    },
+    "attack": {
+      "A07": {
+        "n": 25,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "A08": {
+        "n": 21,
+        "eer": null,
+        "auc": null,
+        "f1": 0.975609756097561,
+        "acc": 0.9523809523809523,
+        "accuracy": 0.9523809523809523,
+        "reason": "single_class_group"
+      },
+      "A09": {
+        "n": 21,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "A10": {
+        "n": 19,
+        "eer": null,
+        "auc": null,
+        "f1": 0.972972972972973,
+        "acc": 0.9473684210526315,
+        "accuracy": 0.9473684210526315,
+        "reason": "single_class_group"
+      },
+      "A11": {
+        "n": 19,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "A12": {
+        "n": 26,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9803921568627451,
+        "acc": 0.9615384615384616,
+        "accuracy": 0.9615384615384616,
+        "reason": "single_class_group"
+      },
+      "A13": {
+        "n": 28,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9818181818181818,
+        "acc": 0.9642857142857143,
+        "accuracy": 0.9642857142857143,
+        "reason": "single_class_group"
+      },
+      "A14": {
+        "n": 25,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9130434782608695,
+        "acc": 0.84,
+        "accuracy": 0.84,
+        "reason": "single_class_group"
+      },
+      "A15": {
+        "n": 23,
+        "eer": null,
+        "auc": null,
+        "f1": 0.85,
+        "acc": 0.7391304347826086,
+        "accuracy": 0.7391304347826086,
+        "reason": "single_class_group"
+      },
+      "A16": {
+        "n": 29,
+        "eer": null,
+        "auc": null,
+        "f1": 0.8846153846153846,
+        "acc": 0.7931034482758621,
+        "accuracy": 0.7931034482758621,
+        "reason": "single_class_group"
+      },
+      "A17": {
+        "n": 23,
+        "eer": null,
+        "auc": null,
+        "f1": 0.16,
+        "acc": 0.08695652173913043,
+        "accuracy": 0.08695652173913043,
+        "reason": "single_class_group"
+      },
+      "A18": {
+        "n": 22,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "A19": {
+        "n": 19,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.0,
+        "accuracy": 0.0,
+        "reason": "single_class_group"
+      },
+      "none": {
+        "n": 300,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.99,
+        "accuracy": 0.99,
+        "reason": "single_class_group"
+      }
+    },
+    "codec": {
+      "flac": {
+        "n": 600,
+        "eer": 0.1433333333333333,
+        "auc": 0.9226222222222221,
+        "f1": 0.836852207293666,
+        "acc": 0.8583333333333333,
+        "accuracy": 0.8583333333333333,
+        "reason": "ok"
+      }
+    },
+    "replay": {
+      "logical_access": {
+        "n": 600,
+        "eer": 0.1433333333333333,
+        "auc": 0.9226222222222221,
+        "f1": 0.836852207293666,
+        "acc": 0.8583333333333333,
+        "accuracy": 0.8583333333333333,
+        "reason": "ok"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+group_by,group,n,eer,auc,f1,acc,accuracy,reason
+domain,synthetic_smoke,20,0.4,0.61,0.0,0.5,0.5,ok
+attack,codec_like,1,,,0.0,0.0,0.0,single_class_group
+attack,hf_attenuation,2,,,0.0,0.0,0.0,single_class_group
+attack,modulation,2,,,0.0,0.0,0.0,single_class_group
+attack,none,10,,,0.0,1.0,1.0,single_class_group
+attack,oversmooth,2,,,0.0,0.0,0.0,single_class_group
+attack,phase_anomaly,2,,,0.0,0.0,0.0,single_class_group
+attack,replay_noisy,1,,,0.0,0.0,0.0,single_class_group
+codec,codec_proxy,1,,,0.0,0.0,0.0,single_class_group
+codec,wav,19,0.4222222222222222,0.6333333333333333,0.0,0.5263157894736842,0.5263157894736842,ok
+replay,none,19,0.4222222222222222,0.6555555555555557,0.0,0.5263157894736842,0.5263157894736842,ok
+replay,replay,1,,,0.0,0.0,0.0,single_class_group

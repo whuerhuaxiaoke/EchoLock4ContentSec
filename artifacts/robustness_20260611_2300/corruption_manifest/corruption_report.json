@@ -1,0 +1,14 @@
+{
+  "total": 400,
+  "errors": [],
+  "corruption_counts": {
+    "clean": 400,
+    "resample_8k": 400,
+    "noise_snr20": 400,
+    "noise_snr10": 400,
+    "noise_snr5": 400,
+    "dropout_1pct": 400,
+    "dropout_3pct": 400,
+    "clipping_mild": 400
+  }
+}

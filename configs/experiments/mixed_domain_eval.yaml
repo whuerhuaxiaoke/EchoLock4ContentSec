@@ -1,0 +1,47 @@
+# Mixed-domain eval suite
+run_id: mixed_domain_eval
+out_dir: artifacts/mixed_domain_20260617_1800/evals
+default_config: configs/experiments/mixed_domain_mamba_2s.yaml
+
+tasks:
+  # Mixed Mamba on CVoiceFake eval
+  - name: mixed_mamba_on_cvoicefake
+    kind: eval
+    checkpoint: /mnt/data/zw/EchoLock4ContentSec-main/artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt
+    manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_cvoicefake.csv
+    config: configs/experiments/mixed_domain_mamba_2s.yaml
+
+  # Mixed Mamba on ASVspoof eval
+  - name: mixed_mamba_on_asvspoof
+    kind: eval
+    checkpoint: /mnt/data/zw/EchoLock4ContentSec-main/artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt
+    manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_asvspoof.csv
+    config: configs/experiments/mixed_domain_mamba_2s.yaml
+
+  # Mixed Mamba on combined eval
+  - name: mixed_mamba_on_combined
+    kind: eval
+    checkpoint: /mnt/data/zw/EchoLock4ContentSec-main/artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt
+    manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_combined.csv
+    config: configs/experiments/mixed_domain_mamba_2s.yaml
+
+  # Mixed BiGRU on CVoiceFake eval
+  - name: mixed_bigru_on_cvoicefake
+    kind: eval
+    checkpoint: /mnt/data/zw/EchoLock4ContentSec-main/artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt
+    manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_cvoicefake.csv
+    config: configs/experiments/mixed_domain_bigru_2s.yaml
+
+  # Mixed BiGRU on ASVspoof eval
+  - name: mixed_bigru_on_asvspoof
+    kind: eval
+    checkpoint: /mnt/data/zw/EchoLock4ContentSec-main/artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt
+    manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_asvspoof.csv
+    config: configs/experiments/mixed_domain_bigru_2s.yaml
+
+  # Mixed BiGRU on combined eval
+  - name: mixed_bigru_on_combined
+    kind: eval
+    checkpoint: /mnt/data/zw/EchoLock4ContentSec-main/artifacts/strong_aug_5epoch_crossdomain_20260616/strong_aug_5epoch/checkpoint.pt
+    manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_combined.csv
+    config: configs/experiments/mixed_domain_bigru_2s.yaml

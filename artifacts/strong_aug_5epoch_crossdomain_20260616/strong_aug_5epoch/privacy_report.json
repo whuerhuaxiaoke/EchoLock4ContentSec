@@ -1,0 +1,11 @@
+{
+  "cache_dir": "artifacts/mixed_domain_20260610_1205/token_cache_mixed_bigru",
+  "files_checked": 2090,
+  "cache_files_found": 2090,
+  "raw_audio_persisted": false,
+  "semantic_token_discarded": true,
+  "transcript_used": false,
+  "token_cache_contains_waveform": false,
+  "issues": [],
+  "status": "pass"
+}

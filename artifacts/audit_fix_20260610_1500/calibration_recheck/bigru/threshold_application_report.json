@@ -1,0 +1,21 @@
+{
+  "combined": {
+    "n_total": 1400,
+    "n_fallback_to_global": 600,
+    "unknown_domains": [
+      "asvspoof2019_la_hf"
+    ],
+    "domain_thresholds_used": {
+      "asvspoof2019_la_hf": {
+        "threshold": 0.315,
+        "source": "global_fallback",
+        "n_in_eval": 600
+      },
+      "cvoicefake_small": {
+        "threshold": 0.315,
+        "source": "dev",
+        "n_in_eval": 800
+      }
+    }
+  }
+}

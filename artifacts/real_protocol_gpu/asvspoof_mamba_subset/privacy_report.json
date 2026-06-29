@@ -1,0 +1,11 @@
+{
+  "cache_dir": "artifacts/real_protocol_gpu/token_cache_asvspoof",
+  "files_checked": 440,
+  "cache_files_found": 440,
+  "raw_audio_persisted": false,
+  "semantic_token_discarded": true,
+  "transcript_used": false,
+  "token_cache_contains_waveform": false,
+  "issues": [],
+  "status": "pass"
+}

@@ -1,0 +1,44 @@
+{
+  "run_id": "audit_fix_20260610_1500",
+  "status": "complete",
+  "started_at": "2026-06-10T15:00:00+08:00",
+  "finished_at": "2026-06-10T15:30:00+08:00",
+  "git_commit_start": "0868ffd",
+  "git_commit_end": "a6ea2b2",
+  "scope": "mixed-domain audit fix (6 issues)",
+  "files_changed": [
+    "echolock/data/sampling.py",
+    "echolock/train.py",
+    "echolock/experiments/analysis.py",
+    "scripts/calibrate_and_eval.py",
+    "scripts/score_analysis.py",
+    "scripts/build_mixed_domain.py",
+    "docs/mixed_domain_training.md",
+    "docs/generalization_findings.md",
+    "docs/experiment_workflow.md",
+    "tests/test_sampling.py",
+    "tests/test_calibration.py",
+    "tests/test_build_mixed_domain.py",
+    "tests/test_attack_source.py"
+  ],
+  "tests": {
+    "py_compile": {"passed": 6, "total": 6},
+    "pytest_new": {"passed": 43, "total": 43},
+    "pytest_existing": {"passed": 14, "total": 14, "skipped": 2}
+  },
+  "audit_issues_fixed": [
+    {"id": 1, "title": "DomainLabelBalancedBatchSampler overstated claims", "status": "fixed"},
+    {"id": 2, "title": "Per-domain calibration applied globally", "status": "fixed"},
+    {"id": 3, "title": "Per-domain z-norm is transductive (not deployable)", "status": "fixed"},
+    {"id": 4, "title": "GPU usage record inconsistency", "status": "documented"},
+    {"id": 5, "title": "Attack attribution error (A17/A18/A19)", "status": "fixed"},
+    {"id": 6, "title": "build_mixed_domain.py hardcoded absolute path", "status": "fixed"}
+  ],
+  "compliance": {
+    "no_processes_killed": true,
+    "no_secrets_committed": true,
+    "no_old_artifacts_overwritten": true,
+    "no_gpu_used": true,
+    "all_tests_pass": true
+  }
+}

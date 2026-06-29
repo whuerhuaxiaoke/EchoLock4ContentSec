@@ -1,0 +1,43 @@
+{
+  "cvoicefake": {
+    "n_total": 800,
+    "n_fallback_to_global": 0,
+    "unknown_domains": [],
+    "domain_thresholds_used": {
+      "cvoicefake_small": {
+        "threshold": 0.305,
+        "source": "dev",
+        "n_in_eval": 800
+      }
+    }
+  },
+  "asvspoof": {
+    "n_total": 600,
+    "n_fallback_to_global": 0,
+    "unknown_domains": [],
+    "domain_thresholds_used": {
+      "asvspoof2019_la_hf": {
+        "threshold": 0.06,
+        "source": "dev",
+        "n_in_eval": 600
+      }
+    }
+  },
+  "combined": {
+    "n_total": 1400,
+    "n_fallback_to_global": 0,
+    "unknown_domains": [],
+    "domain_thresholds_used": {
+      "asvspoof2019_la_hf": {
+        "threshold": 0.06,
+        "source": "dev",
+        "n_in_eval": 600
+      },
+      "cvoicefake_small": {
+        "threshold": 0.305,
+        "source": "dev",
+        "n_in_eval": 800
+      }
+    }
+  }
+}

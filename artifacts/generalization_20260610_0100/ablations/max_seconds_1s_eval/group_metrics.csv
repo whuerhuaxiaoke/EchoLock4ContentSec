@@ -1,0 +1,10 @@
+group_by,group,n,eer,auc,f1,acc,accuracy,reason
+domain,cvoicefake_small,1600,0.125625,0.940103125,0.8719851576994434,0.870625,0.870625,ok
+attack,griffin_lim,132,,,0.5806451612903226,0.4090909090909091,0.4090909090909091,single_class_group
+attack,multiband_melgan,156,,,1.0,1.0,1.0,single_class_group
+attack,none,800,,,0.0,0.86,0.86,single_class_group
+attack,parallel_wavegan,168,,,1.0,1.0,1.0,single_class_group
+attack,style_melgan,172,,,1.0,1.0,1.0,single_class_group
+attack,world,172,,,0.9480122324159022,0.9011627906976745,0.9011627906976745,single_class_group
+codec,mp3,1600,0.125625,0.940103125,0.8719851576994434,0.870625,0.870625,ok
+replay,none,1600,0.125625,0.940103125,0.8719851576994434,0.870625,0.870625,ok

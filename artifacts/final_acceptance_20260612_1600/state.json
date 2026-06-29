@@ -1,0 +1,54 @@
+{
+  "validated_commit": "542b22506a8941e0b832ad0adf8ca68cc4f0b0a1",
+  "validated_commit_short": "542b225",
+  "validation_note": "Commit 542b225 is the acceptance-tested engineering state pushed to origin/main. This metadata file was corrected after validation; the previous version incorrectly listed a41a3f1 as the validated commit.",
+  "previous_report_commit_field_was": "a41a3f1",
+  "timestamp": "2026-06-12T16:00:00+08:00",
+  "host": "training-host",
+  "python_version": "3.10.12",
+  "environment": ".uv-venv",
+  "pytest_result": {
+    "total": 129,
+    "passed": 125,
+    "skipped": 4,
+    "failed": 0,
+    "errors": 0,
+    "warnings": 5,
+    "duration_seconds": 27
+  },
+  "skipped_tests": [
+    {
+      "name": "test_sequence_backend.py::test_default_backend_is_mamba_on_gpu",
+      "reason": "Requires CUDA GPU; current host runs CPU-only test suite"
+    },
+    {
+      "name": "test_shell_wrappers.py::test_uses_portable_project_root[run_smoke.sh]",
+      "reason": "Shell script not found or not executable in test sandbox"
+    },
+    {
+      "name": "test_shell_wrappers.py::test_uses_portable_project_root[run_demo.sh]",
+      "reason": "Shell script not found or not executable in test sandbox"
+    },
+    {
+      "name": "test_shell_wrappers.py::test_uses_portable_project_root[download_optional_resources.sh]",
+      "reason": "Shell script not found or not executable in test sandbox"
+    }
+  ],
+  "speechtokenizer_package_importable": true,
+  "speechtokenizer_weights_exist": true,
+  "speechtokenizer_real_test_status": "PASSED",
+  "git_status": "clean",
+  "git_dirty": false,
+  "tracked_artifacts_audit": {
+    "pytest_log_tracked": false,
+    "pytest_log_path": "removed from tracking",
+    "checkpoint_tracked": false,
+    "pt_files_tracked": false,
+    "pth_files_tracked": false,
+    "ckpt_files_tracked": false,
+    "token_cache_tracked": false,
+    "wandb_tracked": false
+  },
+  "tracked_artifact_audit_checked_at": "2026-06-12T16:00:00+08:00",
+  "actual_git_status_clean": true
+}

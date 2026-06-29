@@ -1,0 +1,51 @@
+{
+  "run_id": "cross_domain_eval",
+  "status": "complete",
+  "started_at": "2026-06-17T09:59:30.975165",
+  "git_commit": "unknown",
+  "environment": {
+    "torch": "2.4.1+cu121",
+    "cuda_available": "True",
+    "cuda": "12.1",
+    "mamba_ssm": "not_installed"
+  },
+  "experiments": [
+    {
+      "name": "cvoice_on_asvspoof",
+      "kind": "eval",
+      "metrics": {
+        "_wall_time_s": 3.8,
+        "_returncode": 1,
+        "_log": "artifacts/cross_domain_eval/logs/cvoice_on_asvspoof.log"
+      }
+    },
+    {
+      "name": "asvspoof_on_cvoice",
+      "kind": "eval",
+      "metrics": {
+        "_wall_time_s": 3.8,
+        "_returncode": 1,
+        "_log": "artifacts/cross_domain_eval/logs/asvspoof_on_cvoice.log"
+      }
+    },
+    {
+      "name": "cvoice_in_domain",
+      "kind": "eval",
+      "metrics": {
+        "_wall_time_s": 3.9,
+        "_returncode": 1,
+        "_log": "artifacts/cross_domain_eval/logs/cvoice_in_domain.log"
+      }
+    },
+    {
+      "name": "asvspoof_in_domain",
+      "kind": "eval",
+      "metrics": {
+        "_wall_time_s": 3.8,
+        "_returncode": 1,
+        "_log": "artifacts/cross_domain_eval/logs/asvspoof_in_domain.log"
+      }
+    }
+  ],
+  "finished_at": "2026-06-17T09:59:48.578051"
+}

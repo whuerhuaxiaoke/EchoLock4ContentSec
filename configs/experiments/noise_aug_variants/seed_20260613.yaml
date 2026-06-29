@@ -1,0 +1,48 @@
+# Mixed-domain BiGRU 2s — noise augmentation experiment
+# Builds on mixed_domain_bigru_2s.yaml, adds Gaussian noise augmentation during training
+seed: 20260613
+sample_rate: 16000
+frontend:
+  name: speechtokenizer
+  strict: true
+  config_path: weights/speechtokenizer_hubert_avg/config.json
+  checkpoint_path: weights/speechtokenizer_hubert_avg/SpeechTokenizer.pt
+  discard_semantic: true
+  num_codebooks: 7
+  num_bins: 1024
+  max_frames: 96
+  cache_dir: artifacts/mixed_domain_20260610_1205/token_cache_mixed_bigru
+  use_cache: true
+data:
+  train_manifest: data/mixed_domain/cvoice_asv_balanced_v1/train.csv
+  dev_manifest: data/mixed_domain/cvoice_asv_balanced_v1/dev.csv
+  eval_manifest: data/mixed_domain/cvoice_asv_balanced_v1/eval_combined.csv
+  max_seconds: 2.0
+  batch_size: 4
+  num_workers: 0
+  augment: true
+  noise_augment:
+    enabled: true
+    probability: 0.5
+    snr_db_choices: [5, 10, 20, 30]
+  sampler: domain_label_balanced
+model:
+  num_codebooks: 7
+  vocab_size: 1024
+  embed_dim: 16
+  hidden_dim: 64
+  num_layers: 1
+  dropout: 0.1
+  packing: shuffle_aware
+  sequence_backend: fallback_bigru
+train:
+  epochs: 2
+  lr: 0.001
+  weight_decay: 0.0001
+  threshold: 0.5
+  device: cuda
+  out_dir: artifacts/research_round_20260612_noise_seed_sweep/seed_20260613
+  log_every: 10
+  lambda_bce: 1.0
+  lambda_supcon: 0.0
+  lambda_ebm: 0.0

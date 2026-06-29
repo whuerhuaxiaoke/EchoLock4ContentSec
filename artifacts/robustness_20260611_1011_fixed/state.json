@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "started_at": "2026-06-11T10:34:59+00:00",
+  "host": "training-host",
+  "selected_gpu": 4,
+  "corruption_matrix": [
+    "clean",
+    "resample_8k",
+    "noise_snr20",
+    "noise_snr10",
+    "noise_snr5",
+    "dropout_1pct",
+    "dropout_3pct",
+    "clipping_mild"
+  ],
+  "data_subset": 400,
+  "total_corrupted_samples": 3200,
+  "fixes_applied": [
+    "resample_8k round-trip (sr->8000->sr) with length preservation",
+    "stable deterministic seed offsets (no hash randomization)",
+    "num_samples field fix in analysis",
+    "fail-fast on eval subprocess errors",
+    "1 manual GPU preflight sample + 5 post-run supplemental samples"
+  ],
+  "run_code_base_commit": "b2e3b76",
+  "artifact_commit": "68b0947",
+  "provenance_cleanup_commit": "c57035d"
+}

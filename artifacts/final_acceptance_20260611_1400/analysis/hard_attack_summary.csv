@@ -1,0 +1,11 @@
+model,attack,source,n,accuracy,f1,mean_prob_spoof,false_negatives,false_positives,true_positives,true_negatives
+Mamba,A17,asvspoof,23,0.0,0.0,0.023,23,0,0,0
+Mamba,A18,asvspoof,22,0.0,0.0,0.0158,22,0,0,0
+Mamba,A19,asvspoof,19,0.0,0.0,0.0064,19,0,0,0
+Mamba,griffin_lim,cvoicefake,63,0.1429,0.25,0.2873,54,0,9,0
+Mamba,world,cvoicefake,97,0.5773,0.732,0.6308,41,0,56,0
+BiGRU,A17,asvspoof,23,0.1304,0.2308,0.1738,20,0,3,0
+BiGRU,A18,asvspoof,22,0.0,0.0,0.0347,22,0,0,0
+BiGRU,A19,asvspoof,19,0.1053,0.1905,0.1243,17,0,2,0
+BiGRU,griffin_lim,cvoicefake,63,0.1587,0.274,0.34,53,0,10,0
+BiGRU,world,cvoicefake,97,0.4845,0.6528,0.6225,50,0,47,0

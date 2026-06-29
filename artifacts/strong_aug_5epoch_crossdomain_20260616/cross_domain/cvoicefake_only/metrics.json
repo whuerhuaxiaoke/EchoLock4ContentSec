@@ -1,0 +1,102 @@
+{
+  "f1": 0.8564476885644768,
+  "acc": 0.8525,
+  "accuracy": 0.8525,
+  "eer": 0.13499999999999998,
+  "auc": 0.9348875,
+  "threshold_eer": 0.559489905834198,
+  "threshold": 0.5,
+  "num_samples": 800,
+  "worst_group_eer": 0.13499999999999998,
+  "groups": {
+    "domain": {
+      "cvoicefake_small": {
+        "n": 800,
+        "eer": 0.13499999999999998,
+        "auc": 0.9348875,
+        "f1": 0.8564476885644768,
+        "acc": 0.8525,
+        "accuracy": 0.8525,
+        "reason": "ok"
+      }
+    },
+    "attack": {
+      "griffin_lim": {
+        "n": 63,
+        "eer": null,
+        "auc": null,
+        "f1": 0.5681818181818182,
+        "acc": 0.3968253968253968,
+        "accuracy": 0.3968253968253968,
+        "reason": "single_class_group"
+      },
+      "multiband_melgan": {
+        "n": 79,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "none": {
+        "n": 400,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.825,
+        "accuracy": 0.825,
+        "reason": "single_class_group"
+      },
+      "parallel_wavegan": {
+        "n": 75,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "style_melgan": {
+        "n": 86,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "world": {
+        "n": 97,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9456521739130435,
+        "acc": 0.8969072164948454,
+        "accuracy": 0.8969072164948454,
+        "reason": "single_class_group"
+      }
+    },
+    "codec": {
+      "mp3": {
+        "n": 800,
+        "eer": 0.13499999999999998,
+        "auc": 0.9348875,
+        "f1": 0.8564476885644768,
+        "acc": 0.8525,
+        "accuracy": 0.8525,
+        "reason": "ok"
+      }
+    },
+    "replay": {
+      "none": {
+        "n": 800,
+        "eer": 0.13499999999999998,
+        "auc": 0.9348875,
+        "f1": 0.8564476885644768,
+        "acc": 0.8525,
+        "accuracy": 0.8525,
+        "reason": "ok"
+      }
+    }
+  }
+}

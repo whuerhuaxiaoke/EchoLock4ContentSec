@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-11T14:00:00",
+  "run_base_commit": "44ea723a1eecc0f7d0397641d48db56df591f142",
+  "artifact_commit": "910f0985918e2fd0f4357dffa147128d5c402a02",
+  "report_fix_commit": "815ac7f",
+  "branch": "main",
+  "working_tree": "clean",
+  "gpu": "NVIDIA A100-SXM4-80GB (GPU 3)",
+  "gpu_preflight_source": "Referenced from artifacts/mixed_domain_20260610_1205/logs/preflight.log (5-sample preflight taken 2026-06-10 12:05 UTC for the mixed-domain training run; GPU 4 was selected for that run; final acceptance re-used the same node). No independent 5-sample preflight was preserved for the 2026-06-11 final acceptance eval run itself. A current audit nvidia-smi snapshot is recorded separately in gpu_preflight_reference.txt.",
+  "dev_split": {
+    "manifest": "data/mixed_domain/cvoice_asv_balanced_v1/dev.csv",
+    "n": 1200,
+    "bonafide": 600,
+    "spoof": 600,
+    "cvoicefake": 800,
+    "asvspoof": 400
+  },
+  "dev_predictions": {
+    "mamba": {
+      "checkpoint": "artifacts/mixed_domain_20260610_1205/mixed_mamba/checkpoint.pt",
+      "config": "configs/experiments/mixed_domain_mamba_2s.yaml",
+      "auc": 0.9604,
+      "accuracy": 0.9017,
+      "eer": 0.105,
+      "n": 1200
+    },
+    "bigru": {
+      "checkpoint": "artifacts/mixed_domain_20260610_1205/mixed_bigru/checkpoint.pt",
+      "config": "configs/experiments/mixed_domain_bigru_2s.yaml",
+      "auc": 0.9696,
+      "accuracy": 0.9025,
+      "eer": 0.095,
+      "n": 1200
+    }
+  },
+  "calibration": {
+    "method": "per-model dev predictions, per-domain thresholds",
+    "no_eval_as_dev_fallback": true,
+    "mamba_global_threshold": 0.28,
+    "mamba_per_domain": {"cvoicefake_small": 0.28, "asvspoof2019_la_hf": 0.03},
+    "bigru_global_threshold": 0.305,
+    "bigru_per_domain": {"cvoicefake_small": 0.305, "asvspoof2019_la_hf": 0.06}
+  },
+  "score_analysis": {
+    "mamba_combined_devfit_auc": 0.8381,
+    "bigru_combined_devfit_auc": 0.9097
+  },
+  "hard_attacks": {
+    "A17": {"mamba_acc": 0.0, "bigru_acc": 0.1304},
+    "A18": {"mamba_acc": 0.0, "bigru_acc": 0.0},
+    "A19": {"mamba_acc": 0.0, "bigru_acc": 0.1053},
+    "griffin_lim": {"mamba_acc": 0.1429, "bigru_acc": 0.1587},
+    "world": {"mamba_acc": 0.5773, "bigru_acc": 0.4845}
+  }
+}

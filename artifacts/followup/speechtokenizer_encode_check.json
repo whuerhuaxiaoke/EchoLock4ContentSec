@@ -1,0 +1,45 @@
+{
+  "audio": "data/smoke/wav/sample_0001.wav",
+  "raw_codes_shape_qbt_or_bqt": [
+    8,
+    1,
+    20
+  ],
+  "normalised_codes_shape_bqt": [
+    1,
+    8,
+    20
+  ],
+  "semantic_codes_slice": "codes[:, :1, :]",
+  "semantic_shape_bqt": [
+    1,
+    1,
+    20
+  ],
+  "acoustic_codes_slice": "codes[:, 1:, :]",
+  "acoustic_shape_bqt": [
+    1,
+    7,
+    20
+  ],
+  "frontend_tokens_shape_bqt": [
+    1,
+    7,
+    20
+  ],
+  "frontend_mask_shape_bt": [
+    1,
+    20
+  ],
+  "frontend": "speechtokenizer",
+  "privacy_flags": {
+    "semantic_token_discarded": true,
+    "raw_audio_persisted": false,
+    "transcript_used": false,
+    "frontend": "speechtokenizer",
+    "acoustic_rvq_layers": 7,
+    "warning": null,
+    "speech_tokenizer_checkpoint": "SpeechTokenizer.pt"
+  },
+  "acoustic_equals_wrapper_prefix": true
+}

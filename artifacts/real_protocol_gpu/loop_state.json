@@ -1,0 +1,31 @@
+{
+  "status": "asvspoof_subset_trained_eval_complete_cvoicefake_small_prepared",
+  "gpu": 4,
+  "mamba_backend": "mamba_ssm",
+  "asvspoof": {
+    "parquets_verified": true,
+    "subset_counts": {
+      "train": 320,
+      "dev": 120,
+      "eval": 160
+    },
+    "checkpoint": "artifacts/real_protocol_gpu/asvspoof_mamba_subset/checkpoint.pt",
+    "eval_metrics": {
+      "f1": 0.7218045112781954,
+      "accuracy": 0.76875,
+      "eer": 0.14375000000000002,
+      "auc": 0.9048437500000001,
+      "num_samples": 160
+    }
+  },
+  "cvoicefake_small": {
+    "download_verified": true,
+    "md5": "8052391a7bec9052976d4aefa1530c92",
+    "rows": 138136,
+    "labels": {
+      "spoof": 114592,
+      "bonafide": 23544
+    },
+    "manifests": "data/cvoicefake_small/manifests"
+  }
+}

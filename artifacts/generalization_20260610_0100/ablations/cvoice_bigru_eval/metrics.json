@@ -1,0 +1,102 @@
+{
+  "f1": 0.8933943754087639,
+  "acc": 0.898125,
+  "accuracy": 0.898125,
+  "eer": 0.116875,
+  "auc": 0.9464421875,
+  "threshold_eer": 0.3268028795719147,
+  "threshold": 0.5,
+  "num_samples": 1600,
+  "worst_group_eer": 0.116875,
+  "groups": {
+    "domain": {
+      "cvoicefake_small": {
+        "n": 1600,
+        "eer": 0.116875,
+        "auc": 0.9464421875,
+        "f1": 0.8933943754087639,
+        "acc": 0.898125,
+        "accuracy": 0.898125,
+        "reason": "ok"
+      }
+    },
+    "attack": {
+      "griffin_lim": {
+        "n": 132,
+        "eer": null,
+        "auc": null,
+        "f1": 0.45614035087719296,
+        "acc": 0.29545454545454547,
+        "accuracy": 0.29545454545454547,
+        "reason": "single_class_group"
+      },
+      "multiband_melgan": {
+        "n": 156,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "none": {
+        "n": 800,
+        "eer": null,
+        "auc": null,
+        "f1": 0.0,
+        "acc": 0.9425,
+        "accuracy": 0.9425,
+        "reason": "single_class_group"
+      },
+      "parallel_wavegan": {
+        "n": 168,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9970149253731343,
+        "acc": 0.9940476190476191,
+        "accuracy": 0.9940476190476191,
+        "reason": "single_class_group"
+      },
+      "style_melgan": {
+        "n": 172,
+        "eer": null,
+        "auc": null,
+        "f1": 1.0,
+        "acc": 1.0,
+        "accuracy": 1.0,
+        "reason": "single_class_group"
+      },
+      "world": {
+        "n": 172,
+        "eer": null,
+        "auc": null,
+        "f1": 0.9283489096573209,
+        "acc": 0.8662790697674418,
+        "accuracy": 0.8662790697674418,
+        "reason": "single_class_group"
+      }
+    },
+    "codec": {
+      "mp3": {
+        "n": 1600,
+        "eer": 0.116875,
+        "auc": 0.9464421875,
+        "f1": 0.8933943754087639,
+        "acc": 0.898125,
+        "accuracy": 0.898125,
+        "reason": "ok"
+      }
+    },
+    "replay": {
+      "none": {
+        "n": 1600,
+        "eer": 0.116875,
+        "auc": 0.9464421875,
+        "f1": 0.8933943754087639,
+        "acc": 0.898125,
+        "accuracy": 0.898125,
+        "reason": "ok"
+      }
+    }
+  }
+}

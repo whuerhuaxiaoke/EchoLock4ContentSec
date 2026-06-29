@@ -1,0 +1,76 @@
+{
+  "artifacts_smoke_preserved": true,
+  "artifacts_smoke_speechtokenizer": "artifacts/smoke_speechtokenizer",
+  "assertions_passed": true,
+  "compileall_passed": true,
+  "completed_at_utc": "2026-06-09T03:36:54Z",
+  "config_created": true,
+  "dependencies_ready": true,
+  "encode_shapes": {
+    "acoustic_shape_bqt": [
+      1,
+      7,
+      20
+    ],
+    "frontend_tokens_shape_bqt": [
+      1,
+      7,
+      20
+    ],
+    "normalised_codes_shape_bqt": [
+      1,
+      8,
+      20
+    ],
+    "raw_codes_shape_qbt_or_bqt": [
+      8,
+      1,
+      20
+    ],
+    "semantic_shape_bqt": [
+      1,
+      1,
+      20
+    ]
+  },
+  "eval_passed": true,
+  "frontend_code_updated": true,
+  "independent_encode_check_passed": true,
+  "infer_frontend": "speechtokenizer",
+  "infer_passed": true,
+  "infer_privacy_flags": {
+    "acoustic_rvq_layers": 7,
+    "frontend": "speechtokenizer",
+    "raw_audio_persisted": false,
+    "semantic_token_discarded": true,
+    "speech_tokenizer_checkpoint": "SpeechTokenizer.pt",
+    "transcript_used": false,
+    "warning": null
+  },
+  "local_stream_download_succeeded": true,
+  "metrics_summary": {
+    "accuracy": 0.5,
+    "auc": 0.61,
+    "eer": 0.4,
+    "f1": 0.0,
+    "num_samples": 20,
+    "worst_group_eer": 0.4222222222222222
+  },
+  "phase": "complete",
+  "privacy_report_status": "pass",
+  "pytest_passed": "12 passed, 4 warnings",
+  "real_frontend_test_created": true,
+  "remote_hf_download_blocker": "[Errno 101] Network is unreachable from remote host during hf_hub_download HEAD",
+  "remote_project": "<PROJECT_ROOT>",
+  "speechtokenizer_package": "1.0.1",
+  "torch_torchaudio_cpu_pair": "2.11.0+cpu",
+  "training_passed": true,
+  "weights": {
+    "checkpoint": "weights/speechtokenizer_hubert_avg/SpeechTokenizer.pt",
+    "checkpoint_bytes": 481906997,
+    "config": "weights/speechtokenizer_hubert_avg/config.json",
+    "config_bytes": 906
+  },
+  "weights_checkpoint_downloaded": true,
+  "weights_config_downloaded": true
+}

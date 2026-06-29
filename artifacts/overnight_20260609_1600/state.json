@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "started_at": "2026-06-09T15:54:00+08:00",
+  "finished_at": "2026-06-09T17:15:00+08:00",
+  "gpu_index": 4,
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "commands_run_summary": [
+    "GPU sampling (5x nvidia-smi)",
+    "py_compile scripts/*.py echolock/**/*.py",
+    "pytest tests/test_metrics.py tests/test_model_shapes.py tests/test_privacy_frontend.py",
+    "python scripts/make_cvoicefake_balanced_subset.py",
+    "python -m echolock.train --config configs/real_cvoicefake_gpu.yaml",
+    "python -m echolock.eval --config configs/real_cvoicefake_gpu.yaml --checkpoint ... --manifest ... --out ...",
+    "python scripts/batch_infer.py --checkpoint ... --manifest ... --out ... (CVoiceFake)",
+    "python scripts/export_asvspoof_hf_subset.py --out-root ... --train-per-label 1000 --dev-per-label 200 --eval-per-label 300",
+    "python -m echolock.train --config configs/real_asvspoof_gpu_large.yaml",
+    "python -m echolock.eval --config configs/real_asvspoof_gpu_large.yaml --checkpoint ... --manifest ... --out ...",
+    "python scripts/batch_infer.py --checkpoint ... --manifest ... --out ... (ASVspoof)"
+  ],
+  "cvoicefake": {
+    "subset": {
+      "train": 8000,
+      "dev": 1600,
+      "eval": 1600,
+      "bonafide_per_split": {"train": 4000, "dev": 800, "eval": 800},
+      "spoof_per_split": {"train": 4000, "dev": 800, "eval": 800}
+    },
+    "checkpoint": "artifacts/overnight_20260609_1600/cvoicefake_mamba_subset/checkpoint.pt",
+    "sequence_backend": "mamba_ssm",
+    "frontend_name": "speechtokenizer",
+    "metrics": {
+      "accuracy": 0.8875,
+      "f1": 0.8852,
+      "eer": 0.1188,
+      "auc": 0.9464,
+      "num_samples": 1600,
+      "worst_group_eer": 0.1188
+    },
+    "eval_dir": "artifacts/overnight_20260609_1600/cvoicefake_mamba_subset_eval/",
+    "inference": "artifacts/overnight_20260609_1600/batch_infer/cvoicefake_eval_samples.jsonl"
+  },
+  "asvspoof": {
+    "subset": {
+      "train": 2000,
+      "dev": 400,
+      "eval": 600,
+      "bonafide_per_split": {"train": 1000, "dev": 200, "eval": 300},
+      "spoof_per_split": {"train": 1000, "dev": 200, "eval": 300}
+    },
+    "checkpoint": "artifacts/overnight_20260609_1600/asvspoof_larger_subset/checkpoint.pt",
+    "sequence_backend": "mamba_ssm",
+    "frontend_name": "speechtokenizer",
+    "metrics": {
+      "accuracy": 0.82,
+      "f1": 0.7823,
+      "eer": 0.1433,
+      "auc": 0.92,
+      "num_samples": 600,
+      "worst_group_eer": 0.1433
+    },
+    "eval_dir": "artifacts/overnight_20260609_1600/asvspoof_larger_subset_eval/",
+    "inference": "artifacts/overnight_20260609_1600/batch_infer/asvspoof_eval_samples.jsonl"
+  },
+  "artifact_paths": {
+    "report": "artifacts/overnight_20260609_1600/REPORT.md",
+    "state": "artifacts/overnight_20260609_1600/state.json",
+    "logs": "artifacts/overnight_20260609_1600/logs/",
+    "cvoicefake_subset": "data/cvoicefake_small/balanced_subset/",
+    "asvspoof_subset": "data/asvspoof_hf/real_protocol_subset_large/",
+    "configs": ["configs/real_cvoicefake_gpu.yaml", "configs/real_asvspoof_gpu_large.yaml"]
+  },
+  "blockers": [],
+  "compliance": {
+    "no_processes_killed": true,
+    "only_idle_gpu_used": true,
+    "no_secrets_committed": true
+  }
+}
